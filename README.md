@@ -14,7 +14,7 @@ Home, Technology, ShibaOS, Digital Humans, Character Studio, Ecosystem, Entertai
 - Studio Assembly: studioassembly src/assets/hero-city.jpg.
 - Passport and Portal: passport-platform docs/design/passport-web-dashboard.png and portal-launcher-dashboard.png (design concepts, not production screenshots).
 - Stack, Chloe and driving SVGs are new editorial illustrations; Chloe is not an approved character master and the driving illustration is not product footage. Replace with approved brand art when available.
-- Existing logo, ShibaOS visual and fictional demo assets are retained.
+- ShibaOS home screen: shibaos-core docs/evidence/mina-product-20260906/home-isolated.png (internal development evidence, not a deployed commercial release). Existing logo, ShibaOS visual and fictional demo assets are retained.
 
 ## Release checklist
 Review actual portfolio imagery and status language; verify approved Chloe the Cat and VR Driving imagery, HKSTP disclosure approval and company announcements; check mobile/tablet/desktop, all locale controls, email discovery flow, nine demo routes, three inline demos, ShibaOS interactions, consent banner and social metadata. Existing analytics is consent gated. No new server backend or production video/3D demo added. Ask Shiba worker prompt updated in source, not deployed.
