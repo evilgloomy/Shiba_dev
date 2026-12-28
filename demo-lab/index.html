@@ -1,0 +1,423 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Interactive concept lab | SHIBA</title><link rel="icon" href="/assets/shiba-favicon.webp"><link rel="stylesheet" href="/styles.css?v=20261228"></head><body><main id="main"><div class="wrap" style="padding:2rem 0"><a href="/demos/" class="btn btn-ghost">← Demo Lab / 互動實驗室</a><h1>Interactive concept lab</h1><p>Fictional data only · 概念示範，並非真實客戶部署</p><div class="lang-toggle" role="group" aria-label="Language"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-zh" aria-pressed="false">繁中</button></div></div><section id="examples" aria-labelledby="ex-title">
+      <div class="wrap">
+        <p class="section-label reveal">
+          <span class="lang-en">Applied product examples</span>
+          <span class="lang-zh">應用產品示範</span>
+        </p>
+        <h2 class="section-title reveal" id="ex-title">
+          <span class="lang-en">See how the same operational stack adapts across industries.</span>
+          <span class="lang-zh">看看同一套營運架構如何適配不同行業。</span>
+        </h2>
+        <p class="demo-note reveal">
+          <span class="badge-demo">Demo / 示範</span>
+          <span class="lang-en">Not real client case studies — fictional worlds for direction.</span>
+          <span class="lang-zh">非真實客戶案例——僅作方向展示的虛構世界。</span>
+        </p>
+        <p class="section-intro lang-en reveal">
+          These fictional examples show how one underlying architecture becomes clinic intake ops, professional desks,
+          hospitality guest routing, member platforms, creator ops, and investor pipelines. Every client build is custom.
+        </p>
+        <p class="section-intro lang-zh reveal">
+          點選示範世界，展開寫實模擬畫面，並觀看腳本化 AI 禮賓回覆。每個真實項目均客製設計。
+        </p>
+
+        <div class="demo-gallery reveal" role="tablist" aria-label="Demo worlds" id="example-tabs">
+          <div class="demo-card-shell tilt-target is-selected" data-example="lumina" data-tilt>
+            <button type="button" class="demo-card" role="tab" id="tab-lumina" data-example="lumina" aria-controls="demo-stage" aria-selected="true" tabindex="0">
+              <span class="demo-badge">Demo</span>
+              <picture>
+          <source srcset="/assets/demo-lumina.webp" type="image/webp" />
+                <source srcset="/assets/demo-lumina.jpg" type="image/jpeg" />
+                <img src="/assets/demo-lumina.png" alt="LUMINA demo world" width="640" height="400" loading="lazy" decoding="async" />
+              </picture>
+              <span class="demo-meta">
+                <span class="tab-num">01 · Healthcare</span>
+                <span class="tab-name">LUMINA</span>
+              </span>
+            </button>
+            <a class="demo-preview-cta" href="/demos/lumina/">
+              <span class="lang-en">Click to preview →</span>
+              <span class="lang-zh">點擊預覽 →</span>
+            </a>
+          </div>
+          <div class="demo-card-shell tilt-target" data-example="veritas" data-tilt>
+            <button type="button" class="demo-card" role="tab" id="tab-veritas" data-example="veritas" aria-controls="demo-stage" aria-selected="false" tabindex="-1">
+              <span class="demo-badge">Demo</span>
+              <picture>
+          <source srcset="/assets/demo-veritas.webp" type="image/webp" />
+                <source srcset="/assets/demo-veritas.jpg" type="image/jpeg" />
+                <img src="/assets/demo-veritas.png" alt="VERITAS LAW demo world" width="640" height="400" loading="lazy" decoding="async" />
+              </picture>
+              <span class="demo-meta">
+                <span class="tab-num">02 · Professional</span>
+                <span class="tab-name">VERITAS LAW</span>
+              </span>
+            </button>
+            <a class="demo-preview-cta" href="/demos/veritas/">
+              <span class="lang-en">Click to preview →</span>
+              <span class="lang-zh">點擊預覽 →</span>
+            </a>
+          </div>
+          <div class="demo-card-shell tilt-target" data-example="aurora" data-tilt>
+            <button type="button" class="demo-card" role="tab" id="tab-aurora" data-example="aurora" aria-controls="demo-stage" aria-selected="false" tabindex="-1">
+              <span class="demo-badge">Demo</span>
+              <picture>
+          <source srcset="/assets/demo-aurora.webp" type="image/webp" />
+                <source srcset="/assets/demo-aurora.jpg" type="image/jpeg" />
+                <img src="/assets/demo-aurora.png" alt="AURORA RESIDENCES demo world" width="640" height="400" loading="lazy" decoding="async" />
+              </picture>
+              <span class="demo-meta">
+                <span class="tab-num">03 · Hospitality</span>
+                <span class="tab-name">AURORA</span>
+              </span>
+            </button>
+            <a class="demo-preview-cta" href="/demos/aurora/">
+              <span class="lang-en">Click to preview →</span>
+              <span class="lang-zh">點擊預覽 →</span>
+            </a>
+          </div>
+          <div class="demo-card-shell tilt-target" data-example="velocity" data-tilt>
+            <button type="button" class="demo-card" role="tab" id="tab-velocity" data-example="velocity" aria-controls="demo-stage" aria-selected="false" tabindex="-1">
+              <span class="demo-badge">Demo</span>
+              <picture>
+          <source srcset="/assets/demo-velocity.webp" type="image/webp" />
+                <source srcset="/assets/demo-velocity.jpg" type="image/jpeg" />
+                <img src="/assets/demo-velocity.png" alt="VELOCITY X demo world" width="640" height="400" loading="lazy" decoding="async" />
+              </picture>
+              <span class="demo-meta">
+                <span class="tab-num">04 · Automotive</span>
+                <span class="tab-name">VELOCITY X</span>
+              </span>
+            </button>
+            <a class="demo-preview-cta" href="/demos/velocity/">
+              <span class="lang-en">Click to preview →</span>
+              <span class="lang-zh">點擊預覽 →</span>
+            </a>
+          </div>
+          <div class="demo-card-shell tilt-target" data-example="luna" data-tilt>
+            <button type="button" class="demo-card" role="tab" id="tab-luna" data-example="luna" aria-controls="demo-stage" aria-selected="false" tabindex="-1">
+              <span class="demo-badge">Demo</span>
+              <picture>
+          <source srcset="/assets/demo-luna.webp" type="image/webp" />
+                <source srcset="/assets/demo-luna.jpg" type="image/jpeg" />
+                <img src="/assets/demo-luna.png" alt="LUNA demo world" width="640" height="400" loading="lazy" decoding="async" />
+              </picture>
+              <span class="demo-meta">
+                <span class="tab-num">05 · Creator</span>
+                <span class="tab-name">LUNA</span>
+              </span>
+            </button>
+            <a class="demo-preview-cta" href="/demos/luna/">
+              <span class="lang-en">Click to preview →</span>
+              <span class="lang-zh">點擊預覽 →</span>
+            </a>
+          </div>
+          <div class="demo-card-shell tilt-target" data-example="nexora" data-tilt>
+            <button type="button" class="demo-card" role="tab" id="tab-nexora" data-example="nexora" aria-controls="demo-stage" aria-selected="false" tabindex="-1">
+              <span class="demo-badge">Demo</span>
+              <picture>
+          <source srcset="/assets/demo-nexora.webp" type="image/webp" />
+                <source srcset="/assets/demo-nexora.jpg" type="image/jpeg" />
+                <img src="/assets/demo-nexora.png" alt="NEXORA demo world" width="640" height="400" loading="lazy" decoding="async" />
+              </picture>
+              <span class="demo-meta">
+                <span class="tab-num">06 · Startup</span>
+                <span class="tab-name">NEXORA</span>
+              </span>
+            </button>
+            <a class="demo-preview-cta" href="/demos/nexora/">
+              <span class="lang-en">Click to preview →</span>
+              <span class="lang-zh">點擊預覽 →</span>
+            </a>
+          </div>
+          <div class="demo-card-shell tilt-target" data-example="meridian" data-tilt>
+            <button type="button" class="demo-card" role="tab" id="tab-meridian" data-example="meridian" aria-controls="demo-stage" aria-selected="false" tabindex="-1">
+              <span class="demo-badge">Demo</span>
+              <picture>
+          <source srcset="/assets/demo-meridian.webp" type="image/webp" />
+                <source srcset="/assets/demo-meridian.jpg" type="image/jpeg" />
+                <img src="/assets/demo-meridian.jpg" alt="MERIDIAN hotel ops demo world" width="640" height="400" loading="lazy" decoding="async" />
+              </picture>
+              <span class="demo-meta">
+                <span class="tab-num">07 · Hotel ops</span>
+                <span class="tab-name">MERIDIAN</span>
+              </span>
+            </button>
+            <a class="demo-preview-cta" href="/demos/meridian/">
+              <span class="lang-en">Click to preview →</span>
+              <span class="lang-zh">點擊預覽 →</span>
+            </a>
+          </div>
+          <div class="demo-card-shell tilt-target" data-example="atlas" data-tilt>
+            <button type="button" class="demo-card" role="tab" id="tab-atlas" data-example="atlas" aria-controls="demo-stage" aria-selected="false" tabindex="-1">
+              <span class="demo-badge">Demo</span>
+              <picture>
+          <source srcset="/assets/demo-atlas.webp" type="image/webp" />
+                <source srcset="/assets/demo-atlas.jpg" type="image/jpeg" />
+                <img src="/assets/demo-atlas.jpg" alt="ATLAS Advisory demo world" width="640" height="400" loading="lazy" decoding="async" />
+              </picture>
+              <span class="demo-meta">
+                <span class="tab-num">08 · Consulting</span>
+                <span class="tab-name">ATLAS</span>
+              </span>
+            </button>
+            <a class="demo-preview-cta" href="/demos/atlas/">
+              <span class="lang-en">Click to preview →</span>
+              <span class="lang-zh">點擊預覽 →</span>
+            </a>
+          </div>
+          <div class="demo-card-shell tilt-target" data-example="haven" data-tilt>
+            <button type="button" class="demo-card" role="tab" id="tab-haven" data-example="haven" aria-controls="demo-stage" aria-selected="false" tabindex="-1">
+              <span class="demo-badge">Demo</span>
+              <picture>
+          <source srcset="/assets/demo-haven.webp" type="image/webp" />
+                <source srcset="/assets/demo-haven.jpg" type="image/jpeg" />
+                <img src="/assets/demo-haven.jpg" alt="HAVEN Clinic ops demo world" width="640" height="400" loading="lazy" decoding="async" />
+              </picture>
+              <span class="demo-meta">
+                <span class="tab-num">09 · Clinic ops</span>
+                <span class="tab-name">HAVEN</span>
+              </span>
+            </button>
+            <a class="demo-preview-cta" href="/demos/haven/">
+              <span class="lang-en">Click to preview →</span>
+              <span class="lang-zh">點擊預覽 →</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="demo-stage reveal" id="demo-stage" role="tabpanel" aria-labelledby="tab-lumina">
+          <div class="demo-stage-visual">
+            <picture>
+          <source id="stage-webp" srcset="/assets/demo-lumina.webp" type="image/webp" />
+              <source id="stage-source" srcset="/assets/demo-lumina.jpg" type="image/jpeg" />
+              <img id="stage-img" src="/assets/demo-lumina.png" alt="LUMINA demo — photoreal mockup" width="1200" height="750" loading="lazy" decoding="async" />
+            </picture>
+            <span class="stage-demo-label">Demo / 示範</span>
+          </div>
+          <div class="demo-stage-side">
+            <div class="stage-info">
+              <p class="stage-cat" id="stage-cat">Healthcare · 私人診所</p>
+              <h3 id="stage-name">LUMINA</h3>
+              <p class="stage-blurb lang-en" id="stage-blurb-en">Clinic brand + intake concierge · human handoff</p>
+              <p class="stage-blurb lang-zh" id="stage-blurb-zh">診所品牌 + Intake 禮賓 · 真人接手</p>
+              <div class="stage-launch">
+                <a class="btn btn-primary" id="stage-launch" href="/demos/lumina/">
+                  <span class="lang-en">Launch live demo</span>
+                  <span class="lang-zh">進入互動示範</span>
+                </a>
+                <span class="badge-demo">Interactive concept demo / 互動示範</span>
+              </div>
+            </div>
+            <div class="mock-chat" id="mock-chat" aria-live="polite">
+              <div class="mock-chat-head">
+                <img src="/assets/shiba-mark.png" alt="" width="28" height="28" class="chat-avatar" />
+                <div>
+                  <strong id="chat-agent">Lumina AI Concierge</strong>
+                  <span class="online"><i></i> Online · Demo</span>
+                </div>
+              </div>
+              <div class="mock-chat-body" id="chat-body"></div>
+              <div class="mock-chat-foot">
+                <span class="lang-en">Scripted demo — not live AI</span>
+                <span class="lang-zh">腳本示範 — 非即時 AI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><section id="live-demos" aria-labelledby="live-demos-title">
+      <div class="wrap">
+        <p class="section-label reveal">
+          <span class="lang-en">Live concept demos</span>
+          <span class="lang-zh">互動概念示範</span>
+        </p>
+        <h2 class="section-title reveal" id="live-demos-title">
+          <span class="lang-en">Feel the product patterns — not a brochure.</span>
+          <span class="lang-zh">親身體驗產品模式——不是簡介頁。</span>
+        </h2>
+        <p class="demo-note reveal">
+          <span class="badge-demo">Interactive concept demo / 互動概念示範</span>
+          <span class="lang-en">Fictional data only. Nothing deploys, books, or files a real matter.</span>
+          <span class="lang-zh">僅使用虛構資料。不會真實部署、預約或立案。</span>
+        </p>
+        <p class="section-intro lang-en reveal">
+          Launch into full fictional demo worlds, or try the inline patterns below: Objective Lab, clinic concierge, and professional intake.
+        </p>
+        <p class="section-intro lang-zh reveal">
+          可進入完整虛構示範世界，或試用下方內嵌模式：Objective Lab、診所禮賓、專業 Intake。
+        </p>
+
+        <div class="world-launch-grid reveal" aria-label="Launchable demo worlds">
+          <a class="world-launch-tile" href="/demos/lumina/">
+            <img src="/assets/demo-lumina.jpg" alt="LUMINA fictional clinic demo" width="320" height="200" loading="lazy" />
+            <span class="wlt-meta"><strong>LUMINA</strong><small class="lang-en">Launch live demo</small><small class="lang-zh">進入互動示範</small></span>
+          </a>
+          <a class="world-launch-tile" href="/demos/veritas/">
+            <img src="/assets/demo-veritas.jpg" alt="VERITAS LAW fictional firm demo" width="320" height="200" loading="lazy" />
+            <span class="wlt-meta"><strong>VERITAS</strong><small class="lang-en">Launch live demo</small><small class="lang-zh">進入互動示範</small></span>
+          </a>
+          <a class="world-launch-tile" href="/demos/aurora/">
+            <img src="/assets/demo-aurora.jpg" alt="AURORA fictional residences demo" width="320" height="200" loading="lazy" />
+            <span class="wlt-meta"><strong>AURORA</strong><small class="lang-en">Launch live demo</small><small class="lang-zh">進入互動示範</small></span>
+          </a>
+          <a class="world-launch-tile" href="/demos/velocity/">
+            <img src="/assets/demo-velocity.jpg" alt="VELOCITY X fictional automotive demo" width="320" height="200" loading="lazy" />
+            <span class="wlt-meta"><strong>VELOCITY X</strong><small class="lang-en">Launch live demo</small><small class="lang-zh">進入互動示範</small></span>
+          </a>
+          <a class="world-launch-tile" href="/demos/luna/">
+            <img src="/assets/demo-luna.jpg" alt="LUNA fictional creator demo" width="320" height="200" loading="lazy" />
+            <span class="wlt-meta"><strong>LUNA</strong><small class="lang-en">Launch live demo</small><small class="lang-zh">進入互動示範</small></span>
+          </a>
+          <a class="world-launch-tile" href="/demos/nexora/">
+            <img src="/assets/demo-nexora.jpg" alt="NEXORA fictional investor demo" width="320" height="200" loading="lazy" />
+            <span class="wlt-meta"><strong>NEXORA</strong><small class="lang-en">Launch live demo</small><small class="lang-zh">進入互動示範</small></span>
+          </a>
+          <a class="world-launch-tile" href="/demos/meridian/">
+            <img src="/assets/demo-meridian.jpg" alt="MERIDIAN fictional hotel ops demo" width="320" height="200" loading="lazy" />
+            <span class="wlt-meta"><strong>MERIDIAN</strong><small class="lang-en">Launch live demo</small><small class="lang-zh">進入互動示範</small></span>
+          </a>
+          <a class="world-launch-tile" href="/demos/atlas/">
+            <img src="/assets/demo-atlas.jpg" alt="ATLAS fictional consulting desk demo" width="320" height="200" loading="lazy" />
+            <span class="wlt-meta"><strong>ATLAS</strong><small class="lang-en">Launch live demo</small><small class="lang-zh">進入互動示範</small></span>
+          </a>
+          <a class="world-launch-tile" href="/demos/haven/">
+            <img src="/assets/demo-haven.jpg" alt="HAVEN fictional clinic ops demo" width="320" height="200" loading="lazy" />
+            <span class="wlt-meta"><strong>HAVEN</strong><small class="lang-en">Launch live demo</small><small class="lang-zh">進入互動示範</small></span>
+          </a>
+        </div>
+        <p class="demo-note reveal" style="margin-top:0.75rem">
+          <a href="/demos/" style="font-weight:600;color:var(--warm-brown)"><span class="lang-en">All demo worlds →</span><span class="lang-zh">全部示範世界 →</span></a>
+        </p>
+
+        <div class="live-demo-grid">
+          <!-- A. ShibaOS Objective Lab -->
+          <article class="live-demo-card reveal" id="demo-objective-lab">
+            <div class="live-demo-head">
+              <span class="badge-demo">Interactive concept demo</span>
+              <p class="proof-kicker">SHIBAOS</p>
+              <h3 class="lang-en">Objective Lab</h3>
+              <h3 class="lang-zh">Objective Lab</h3>
+              <p class="lang-en">Type an operational ask. Watch a fictional objective move through evidence → reasoning → prepared (not deployed).</p>
+              <p class="lang-zh">輸入營運指示，觀看虛構 Objective 經 Evidence → Reasoning → Prepared（未部署）。</p>
+            </div>
+            <form class="obj-lab" id="obj-lab-form" autocomplete="off">
+              <label class="field-label" for="obj-ask">
+                <span class="lang-en">Operational ask</span>
+                <span class="lang-zh">營運指示</span>
+              </label>
+              <div class="obj-lab-row">
+                <input type="text" id="obj-ask" name="ask" maxlength="200" required
+                  placeholder="e.g. Why is Route 28 running late today? / 為何 28 路線今日延誤？" />
+                <button type="submit" class="btn btn-primary" id="obj-run">
+                  <span class="lang-en">Run</span>
+                  <span class="lang-zh">執行</span>
+                </button>
+              </div>
+            </form>
+            <ol class="obj-stages" id="obj-stages" aria-live="polite">
+              <li data-stage="0"><span>01</span><div><strong class="lang-en">Objective created</strong><strong class="lang-zh">已建立 Objective</strong><small class="lang-en">Captured as a durable work item</small><small class="lang-zh">寫入可延續的工作項目</small></div><b>—</b></li>
+              <li data-stage="1"><span>02</span><div><strong class="lang-en">Evidence gathered</strong><strong class="lang-zh">已收集 Evidence</strong><small class="lang-en">Fictional ops signals only</small><small class="lang-zh">僅虛構營運訊號</small></div><b>—</b></li>
+              <li data-stage="2"><span>03</span><div><strong class="lang-en">Reasoning</strong><strong class="lang-zh">推理中</strong><small class="lang-en">Compare bounded options</small><small class="lang-zh">比較受控選項</small></div><b>—</b></li>
+              <li data-stage="3"><span>04</span><div><strong class="lang-en">Prepared — Not Deployed</strong><strong class="lang-zh">已準備 — 未部署</strong><small class="lang-en">Awaiting human approval</small><small class="lang-zh">等待人工審批</small></div><b>—</b></li>
+            </ol>
+            <div class="obj-result" id="obj-result" hidden>
+              <span class="os-label">PREPARED · NOT DEPLOYED</span>
+              <strong id="obj-result-title"></strong>
+              <p id="obj-result-body"></p>
+            </div>
+            <div class="live-demo-actions">
+              <button type="button" class="btn btn-primary" id="obj-approve" disabled>
+                <span class="lang-en">Approve</span>
+                <span class="lang-zh">批准</span>
+              </button>
+              <button type="button" class="btn btn-ghost" id="obj-reset">
+                <span class="lang-en">Reset</span>
+                <span class="lang-zh">重設</span>
+              </button>
+            </div>
+            <div class="demo-toast" id="obj-toast" hidden role="status"></div>
+          </article>
+
+          <!-- B. AI Concierge -->
+          <article class="live-demo-card reveal" id="demo-concierge">
+            <div class="live-demo-head">
+              <span class="badge-demo">Demo / 示範 — not a real clinic</span>
+              <p class="proof-kicker">LUMINA-STYLE</p>
+              <h3 class="lang-en">AI Concierge</h3>
+              <h3 class="lang-zh">AI 禮賓</h3>
+              <p class="lang-en">Pick a canned intent. Scripted replies with typing — escalate to Discovery when you ask for a human.</p>
+              <p class="lang-zh">選擇預設意圖，觀看腳本回覆；要求轉接真人時導向 Discovery。</p>
+            </div>
+            <div class="live-chat" aria-live="polite">
+              <div class="live-chat-head">
+                <img src="/assets/shiba-mark.png" alt="" width="28" height="28" />
+                <div>
+                  <strong>Lumina Concierge</strong>
+                  <span class="online"><i></i> Demo online</span>
+                </div>
+              </div>
+              <div class="live-chat-body" id="concierge-body"></div>
+              <div class="live-chat-intents" id="concierge-intents" role="group" aria-label="Concierge intents"></div>
+            </div>
+          </article>
+
+          <!-- C. Intake form -->
+          <article class="live-demo-card reveal" id="demo-intake">
+            <div class="live-demo-head">
+              <span class="badge-demo">Demo / 示範 — not a real firm</span>
+              <p class="proof-kicker">VERITAS-STYLE</p>
+              <h3 class="lang-en">Intake form</h3>
+              <h3 class="lang-zh">Intake 表單</h3>
+              <p class="lang-en">Client-side validation only. Submit prepares a fictional brief and offers Discovery mailto — no network POST.</p>
+              <p class="lang-zh">僅前端驗證。提交後顯示虛構 brief，並提供 Discovery 電郵——不會發送網路請求。</p>
+            </div>
+            <form class="intake-form" id="intake-form" novalidate>
+              <div class="intake-fields" id="intake-fields">
+                <label>
+                  <span class="lang-en">Name</span><span class="lang-zh">姓名</span>
+                  <input type="text" name="name" id="intake-name" required autocomplete="name" maxlength="80" />
+                </label>
+                <label>
+                  <span class="lang-en">Email</span><span class="lang-zh">電郵</span>
+                  <input type="email" name="email" id="intake-email" required autocomplete="email" maxlength="120" />
+                </label>
+                <label>
+                  <span class="lang-en">Matter type</span><span class="lang-zh">事項類型</span>
+                  <select name="matter" id="intake-matter" required>
+                    <option value="">—</option>
+                    <option value="corporate">Corporate / 公司商事</option>
+                    <option value="commercial">Commercial / 商業合約</option>
+                    <option value="employment">Employment / 僱傭</option>
+                    <option value="other">Other / 其他</option>
+                  </select>
+                </label>
+                <label class="intake-full">
+                  <span class="lang-en">Message</span><span class="lang-zh">訊息</span>
+                  <textarea name="message" id="intake-message" required rows="4" maxlength="800" placeholder="Brief outline (fictional)…"></textarea>
+                </label>
+                <p class="field-error" id="intake-error" hidden></p>
+                <button type="submit" class="btn btn-primary">
+                  <span class="lang-en">Prepare brief</span>
+                  <span class="lang-zh">準備 Brief</span>
+                </button>
+              </div>
+              <div class="intake-success" id="intake-success" hidden>
+                <strong class="lang-en">Brief prepared — email it to continue</strong>
+                <strong class="lang-zh">Brief 已準備——可透過電郵繼續</strong>
+                <p class="lang-en">This is a concept demo. No matter was filed. Continue with a real Discovery Call.</p>
+                <p class="lang-zh">此為概念示範，並未真實立案。可繼續預約真正的 Discovery Call。</p>
+                <a class="btn btn-primary" id="intake-mailto" href="mailto:hello@shiba-dev.com?subject=Discovery%20Call%20%E2%80%94%20Intake%20demo">
+                  <span class="lang-en">Email Discovery</span>
+                  <span class="lang-zh">電郵 Discovery</span>
+                </a>
+                <button type="button" class="btn btn-ghost" id="intake-again">
+                  <span class="lang-en">Reset form</span>
+                  <span class="lang-zh">重設表單</span>
+                </button>
+              </div>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section></main><footer class="site-footer"><div class="wrap"><a href="/demos/">Demo Lab</a> · <a href="/">SHIBA</a> · <a href="/#discovery">Discovery Call</a></div></footer><script src="/assets/analytics.js?v=20261228" defer></script><script src="/demo-lab/lab.js?v=20261228" defer></script></body></html>

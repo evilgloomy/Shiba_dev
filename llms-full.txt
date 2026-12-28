@@ -1,31 +1,36 @@
-# Shiba Dev — full agent summary
+# SHIBA — The Digital Human Company
 
-Shiba Dev builds operational intelligent systems under contract. We are not a consumer AI tools marketplace and we do not publish prices.
+> Intelligence. Embodied.
 
-## Organization
-- Name: Shiba Dev
-- Parent: The Shiba Inu Media Company Inc.
-- Locations: Hong Kong · Vancouver
-- Site: https://shiba-dev.com/
-- Email: hello@shiba-dev.com
-- LinkedIn: https://www.linkedin.com/company/shiba-dev/
+Shiba is the technology identity of The Shiba Inu Media Company Inc. We are building technology for digital humans and human–AI interaction. Built in Hong Kong, designed for the world.
 
-## Positioning
-We do not sell AI tools — we deliver operational intelligent systems: bilingual brand sites, multilingual digital representatives constrained to an approved knowledge base, and product work on ArtistAgent.AI / ShibaOS.
+## Digital human stack
+- Infrastructure: Shiba Service Layer (local inference, distributed compute and deployment architecture)
+- Cognition: Aurora Brain and LEMO (research into memory, identity and emotion)
+- Agency: MINA and ShibaOS (scoped objectives, execution, orchestration, verification and human control)
+- Embodiment: Shiba Companion and Character Studio (voice, appearance, animation and interaction)
+- Applications: ShibaOS and our entertainment and experience portfolio
 
-## Clinics & professional services
-Systems for clinics and professional services focus on intake and operations only: WhatsApp, hotline, and FAQ first-response on an approved knowledge base, with clear human handoff. We do not provide clinical advice, medical freelancing, or legal counsel through demos or agents.
+## Portfolio
+Cola B (AI-native artist), Shiba Splash (game in development), Shiba Hearts (life simulation playtest), Shiba Pet (interactive 3D development), Chloe the Cat (character IP), Studio Assembly (modular brick architecture/design brand), VR Driving (simulation and VR brand), Passport (identity and commerce platform in development) and Portal (simulation runtime in development). Integration maturity varies. Concept visuals, prototypes and research are not representations of live commercial deployments.
 
-## Engagement
-Commercial work starts with a 30-minute Discovery Call. Scope, proposal, build, and ops follow Discovery. No public starting prices.
+## Enterprise and demos
+Discovery-first enterprise engagement: hello@shiba-dev.com. Nine coded fictional industry demos and hands-on objective, concierge and intake patterns at https://shiba-dev.com/demos/ and https://shiba-dev.com/demo-lab/. No real client case studies, bookings or professional advice. Consent-gated GA4.
 
-## Demo worlds
-Public demos under /demos/ (Lumina, Veritas, Aurora, Velocity, Luna, Nexora) and related stage examples are fictional illustrations of architecture patterns. They are not real client deployments or case studies.
-
-## Related public pages
-- Homepage: https://shiba-dev.com/
-- ShibaOS overview: https://shiba-dev.com/shibaos/
-- Demos index: https://shiba-dev.com/demos/
-- Concise llms.txt: https://shiba-dev.com/llms.txt
-
-Additional demos: /demos/meridian/ (hotel guest ops), /demos/atlas/ (bilingual client desk), /demos/haven/ (clinic front-desk ops).
+## Explore
+- https://shiba-dev.com/
+- https://shiba-dev.com/technology/
+- https://shiba-dev.com/shibaos/
+- https://shiba-dev.com/digital-humans/
+- https://shiba-dev.com/character-studio/
+- https://shiba-dev.com/ecosystem/
+- https://shiba-dev.com/entertainment/
+- https://shiba-dev.com/games/
+- https://shiba-dev.com/brands/
+- https://shiba-dev.com/mobility/
+- https://shiba-dev.com/research/
+- https://shiba-dev.com/enterprise/
+- https://shiba-dev.com/company/
+- https://shiba-dev.com/newsroom/
+- https://shiba-dev.com/demos/
+- https://shiba-dev.com/demo-lab/

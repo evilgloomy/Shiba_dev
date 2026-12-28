@@ -1,51 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://shiba-dev.com/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://shiba-dev.com/demos/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://shiba-dev.com/demos/lumina/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://shiba-dev.com/demos/veritas/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://shiba-dev.com/demos/aurora/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://shiba-dev.com/demos/velocity/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://shiba-dev.com/demos/luna/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://shiba-dev.com/demos/nexora/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://shiba-dev.com/demos/meridian/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://shiba-dev.com/demos/atlas/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://shiba-dev.com/demos/haven/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://shiba-dev.com/shibaos/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-</urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://shiba-dev.com/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/technology/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/shibaos/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/digital-humans/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/character-studio/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/ecosystem/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/entertainment/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/games/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/brands/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/mobility/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/research/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/enterprise/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/company/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://shiba-dev.com/newsroom/</loc><lastmod>2026-12-28</lastmod></url></urlset>

@@ -25,16 +25,16 @@
     } catch (e) {}
 
     document.title = zh
-      ? "Shiba Dev — 營運級智能系統 | 香港 / 溫哥華"
-      : "Shiba Dev — Operational Intelligent Systems | Hong Kong / Vancouver";
+      ? "互動概念實驗室 | SHIBA"
+      : "Interactive concept lab | SHIBA";
 
     var desc = document.querySelector('meta[name="description"]');
     if (desc) {
       desc.setAttribute(
         "content",
         zh
-          ? "Shiba Dev 交付真正可運作的智能系統——智能品牌網站、多語言數位代表、ArtistAgent.AI。溫哥華 / 香港。由 The Shiba Inu Media Company Inc. 營運。"
-          : "Shiba Dev delivers operational intelligent systems — intelligent brand websites, multilingual digital reps, and ArtistAgent.AI. Vancouver / Hong Kong. Operated by The Shiba Inu Media Company Inc."
+          ? "Shiba Dev 交付真正可運作的智能系統——智能品牌網站、多語言數位代表、the Shiba Digital Human Stack。溫哥華 / 香港。由 The Shiba Inu Media Company Inc. 營運。"
+          : "Shiba Dev delivers operational intelligent systems — intelligent brand websites, multilingual digital reps, and the Shiba Digital Human Stack. Vancouver / Hong Kong. Operated by The Shiba Inu Media Company Inc."
       );
     }
     var og = document.querySelector('meta[property="og:locale"]');
@@ -147,9 +147,9 @@
       blurbEn: "Private clinic · multilingual site + Lumina AI Concierge",
       blurbZh: "私人診所 · 多語言網站 + Lumina AI Concierge",
       agent: "Lumina AI Concierge",
-      webp: "assets/demo-lumina.webp",
-      jpg: "assets/demo-lumina.jpg",
-      png: "assets/demo-lumina.png",
+      webp: "/assets/demo-lumina.webp",
+      jpg: "/assets/demo-lumina.jpg",
+      png: "/assets/demo-lumina.png",
       turns: [
         { role: "bot", en: "Hello — I can help with services, FAQs, or booking triage. What do you need today?", zh: "您好——我可協助服務介紹、常見問題或預約分流。今天需要甚麼？" },
         { role: "user", en: "I'd like to book a consultation.", zh: "我想預約諮詢。" },
@@ -166,9 +166,9 @@
       blurbEn: "Professional services · brand site + Veritas AI Assistant",
       blurbZh: "專業服務 · 品牌網站 + Veritas AI 助理",
       agent: "Veritas AI Assistant",
-      webp: "assets/demo-veritas.webp",
-      jpg: "assets/demo-veritas.jpg",
-      png: "assets/demo-veritas.png",
+      webp: "/assets/demo-veritas.webp",
+      jpg: "/assets/demo-veritas.jpg",
+      png: "/assets/demo-veritas.png",
       turns: [
         { role: "bot", en: "I answer from approved practice materials only. Complex matters escalate to a lawyer.", zh: "我只依據核准實務材料回覆。複雜事項會升級至律師。" },
         { role: "user", en: "Do you handle corporate structuring in Hong Kong?", zh: "你們有處理香港公司架構嗎？" },
@@ -185,9 +185,9 @@
       blurbEn: "Hotel / RE · high-end imagery + Aurora Concierge",
       blurbZh: "酒店／地產 · 高端形象 + Aurora Concierge",
       agent: "Aurora Concierge",
-      webp: "assets/demo-aurora.webp",
-      jpg: "assets/demo-aurora.jpg",
-      png: "assets/demo-aurora.png",
+      webp: "/assets/demo-aurora.webp",
+      jpg: "/assets/demo-aurora.jpg",
+      png: "/assets/demo-aurora.png",
       turns: [
         { role: "bot", en: "I can introduce the project, book a viewing, or connect you to our VIP desk.", zh: "我可介紹項目、預約睇樓，或轉接 VIP 專席。" },
         { role: "user", en: "I'd like a private waterfront viewing this weekend.", zh: "想預約今個週末的海濱私人睇樓。" },
@@ -204,9 +204,9 @@
       blurbEn: "Auto / simulator · interactive platform + VXR ELITE",
       blurbZh: "汽車／模擬器 · 互動平台 + VXR ELITE",
       agent: "VXR ELITE",
-      webp: "assets/demo-velocity.webp",
-      jpg: "assets/demo-velocity.jpg",
-      png: "assets/demo-velocity.png",
+      webp: "/assets/demo-velocity.webp",
+      jpg: "/assets/demo-velocity.jpg",
+      png: "/assets/demo-velocity.png",
       turns: [
         { role: "bot", en: "Ready to drive? I can book a bay, explain models, or open your member telemetry.", zh: "準備開跑？我可預約車位、介紹車型，或開啟會員數據面板。" },
         { role: "user", en: "Book Friday evening — GT3 if available.", zh: "預約星期五晚，有 GT3 更好。" },
@@ -223,9 +223,9 @@
       blurbEn: "Creator brand · personal site + LUNA AI Rep",
       blurbZh: "創作者品牌 · 個人官網 + LUNA AI Rep",
       agent: "LUNA AI Rep",
-      webp: "assets/demo-luna.webp",
-      jpg: "assets/demo-luna.jpg",
-      png: "assets/demo-luna.png",
+      webp: "/assets/demo-luna.webp",
+      jpg: "/assets/demo-luna.jpg",
+      png: "/assets/demo-luna.png",
       turns: [
         { role: "bot", en: "Ask about shows, merch, or collabs — deals escalate to Luna's team.", zh: "可查詢演出、周邊或合作——商務決策轉接團隊。" },
         { role: "user", en: "When is the next Asia tour date?", zh: "下次亞洲巡演是甚麼時候？" },
@@ -242,9 +242,9 @@
       blurbEn: "Startup / investor · enterprise showcase + portal",
       blurbZh: "初創／投資者 · 企業展示 + 投資入口",
       agent: "Nexora Portal",
-      webp: "assets/demo-nexora.webp",
-      jpg: "assets/demo-nexora.jpg",
-      png: "assets/demo-nexora.png",
+      webp: "/assets/demo-nexora.webp",
+      jpg: "/assets/demo-nexora.jpg",
+      png: "/assets/demo-nexora.png",
       turns: [
         { role: "bot", en: "Welcome. I can share product FAQs, ARR highlights, or route investor / partner access requests.", zh: "歡迎。我可分享產品 FAQ、ARR 重點，或轉介投資／商務入口申請。" },
         { role: "user", en: "Request investor portal access.", zh: "想申請投資者入口。" },
@@ -262,9 +262,9 @@
       blurbEn: "Hotel guest ops · request queue + bilingual routing",
       blurbZh: "酒店賓客營運 · 請求佇列 + 雙語分流",
       agent: "Meridian Concierge",
-      webp: "assets/demo-meridian.webp",
-      jpg: "assets/demo-meridian.jpg",
-      png: "assets/demo-meridian.jpg",
+      webp: "/assets/demo-meridian.webp",
+      jpg: "/assets/demo-meridian.jpg",
+      png: "/assets/demo-meridian.jpg",
       turns: [
         { role: "bot", en: "I route guest requests to housekeeping, F&B, transport, or front desk — with duty-manager escalation.", zh: "我將賓客請求分流至房務、餐飲、交通或前台——必要時升級值班經理。" },
         { role: "user", en: "Late checkout to 15:00 for room 1208.", zh: "1208 房延遲退房至 15:00。" },
@@ -281,9 +281,9 @@
       blurbEn: "Bilingual client desk · matter pipeline + approved KB",
       blurbZh: "雙語客戶台 · 事項管道 + 核准知識庫",
       agent: "Atlas Desk Assistant",
-      webp: "assets/demo-atlas.webp",
-      jpg: "assets/demo-atlas.jpg",
-      png: "assets/demo-atlas.jpg",
+      webp: "/assets/demo-atlas.webp",
+      jpg: "/assets/demo-atlas.jpg",
+      png: "/assets/demo-atlas.jpg",
       turns: [
         { role: "bot", en: "I answer from the approved knowledge base and route matters New → Triage → Assigned.", zh: "我只依據核准知識庫回覆，並將事項沿 新建 → 分流 → 已指派 推進。" },
         { role: "user", en: "We need a bilingual operating cadence for our HK entity.", zh: "香港實體需要雙語營運節奏。" },
@@ -300,9 +300,9 @@
       blurbEn: "Clinic front-desk queue · check-in + waiting-room ops (no clinical advice)",
       blurbZh: "診所前台佇列 · 報到 + 候診營運（不含臨床建議）",
       agent: "Haven Front Desk",
-      webp: "assets/demo-haven.webp",
-      jpg: "assets/demo-haven.jpg",
-      png: "assets/demo-haven.jpg",
+      webp: "/assets/demo-haven.webp",
+      jpg: "/assets/demo-haven.jpg",
+      png: "/assets/demo-haven.jpg",
       turns: [
         { role: "bot", en: "I help with check-in, language preference, and waiting-room status. I never give medical advice.", zh: "我協助報到、語言偏好與候診狀態。我從不提供醫療建議。" },
         { role: "user", en: "Check in A. Chan — prefers Cantonese.", zh: "為 A. Chan 報到——偏好粵語。" },
@@ -553,14 +553,14 @@
       {
         en: "What do you build?",
         zh: "你們做甚麼？",
-        replyEn: "We build agentic systems, digital humans, private/local AI, intelligent workflows, and complete AI-native software products — powered by ArtistAgent.AI.",
-        replyZh: "真正可運作的智能系統——Agents、數碼人、私有 AI、工作流程，以及 ArtistAgent.AI。不是 chatbot 元件推銷。"
+        replyEn: "We build agentic systems, digital humans, private/local AI, intelligent workflows, and complete AI-native software products — powered by the Shiba Digital Human Stack.",
+        replyZh: "真正可運作的智能系統——Agents、數碼人、私有 AI、工作流程，以及 the Shiba Digital Human Stack。不是 chatbot 元件推銷。"
       },
       {
         en: "What's your stack?",
         zh: "技術棧？",
-        replyEn: "ShibaOS for objectives and approvals, Mina for realtime voice, ArtistAgent for creative ops, and Shiba Compute for local/hybrid inference — dogfooded inside our own companies.",
-        replyZh: "ShibaOS 負責 Objective 與審批、Mina 即時語音、ArtistAgent 創作營運、Shiba Compute 本地／混合推理——先在自己公司 dogfood。"
+        replyEn: "ShibaOS for objectives and approvals, Mina for realtime voice, Character Studio for creation, and Shiba Compute for local/hybrid inference — dogfooded inside our own companies.",
+        replyZh: "ShibaOS 負責 Objective 與審批、Mina 即時語音、Character Studio 角色創作、Shiba Compute 本地／混合推理——先在自己公司 dogfood。"
       },
       {
         en: "How does Discovery work?",
