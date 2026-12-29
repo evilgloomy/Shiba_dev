@@ -73,3 +73,51 @@
 .page-intro,.contact-band{padding-block:55px}.page-intro:before{opacity:.46}
 }
 .scene p{text-wrap:pretty}.feature-copy .eyebrow{display:flex;font-size:10px}.feature-copy .indicator{width:5px;height:5px;flex-basis:5px}
+.show,.featured{padding-block:clamp(48px,6vw,110px)}
+.heading h1{font-size:clamp(42px,5vw,88px);margin:0 0 40px}
+.filters,.gallerytop{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+.gallerytop{justify-content:space-between}.gallerytop h2{margin:0;font-size:clamp(32px,3.5vw,56px)}.gallerytop a,.jump{color:#8fc8ff}
+.filters{border-bottom:1px solid var(--line);gap:clamp(13px,3vw,46px)}
+.filters button,.plates button,.watch,.dismiss{background:none;border:0;color:inherit;cursor:pointer;padding:0}
+.filters button{font-weight:600;color:#a9afbb;padding-bottom:14px;border-bottom:3px solid transparent}
+.filters button[aria-pressed=true],.filters button:hover{color:white;border-color:#328aff}
+.shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 22px}
+.work div{aspect-ratio:1.55;overflow:hidden;background:#11151b}
+.work img,.plates img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.work:hover,.work:hover h3{color:#94cbff;text-decoration:none}
+.work:hover img,.plates button:hover img{transform:scale(1.035)}
+.work small{display:block;color:#afbbcd;font-size:13px;margin:19px 0 8px}
+.work h3{font-size:clamp(24px,2vw,34px);margin:0;letter-spacing:-.03em}
+.work b{float:right;font-size:20px;color:#7abaff}
+.chloe-the-cat img{object-position:50% 34%}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.85fr);gap:5%;align-items:center;border-top:1px solid var(--line);padding-block:clamp(45px,5vw,94px);scroll-margin-top:12px}
+.story h2{font-size:clamp(36px,4.2vw,72px);margin:22px 0}
+.story p{font-size:clamp(16px,1.25vw,22px);line-height:1.6;color:#c2c9d3}
+.story .kicker{font-size:11px;letter-spacing:.09em}
+.jump,.watch{display:inline-block;font-weight:600;margin:25px 22px 0 0}
+.watch{background:#1264e7;padding:12px 16px;font-size:15px}
+.watch:hover{background:#2275f5}
+.plates{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.plates button{display:block;position:relative;overflow:hidden;background:#14171b;aspect-ratio:1.92;width:100%}
+.plates button:first-child{grid-column:span 2;aspect-ratio:16/9}
+.plates button:first-child:nth-last-child(2){grid-column:span 1;aspect-ratio:1.4}
+.plates button:nth-child(2):last-child{aspect-ratio:1.4}
+.plates b{position:absolute;bottom:10px;right:10px;font-size:22px;line-height:34px;width:34px;background:#0009}
+.story:is(.studio-assembly,.shiba-splash,.shiba-pet) .plates button:last-child img,.studio-assembly .plates button:nth-child(2) img,.story:is(.passport,.portal) img{object-fit:contain}
+.story:is(.studio-assembly,.shiba-splash,.shiba-pet) .plates{grid-template-columns:1.8fr 1fr}
+.story:is(.studio-assembly,.shiba-splash,.shiba-pet) button[data-still]:first-child{grid-column:1;aspect-ratio:1.77}
+.story:is(.studio-assembly,.shiba-splash,.shiba-pet) button[data-still]:last-child{grid-area:1/2/3/3;aspect-ratio:auto;height:100%;position:relative}
+.story:is(.studio-assembly,.shiba-splash,.shiba-pet) button[data-still]:last-child img{position:absolute;inset:0}
+.story.chloe-the-cat .plates{grid-template-columns:1fr 1fr}
+.story.chloe-the-cat button[data-still]:first-child{grid-column:1;grid-row:span 2;aspect-ratio:auto;height:100%;position:relative}
+.story.chloe-the-cat button[data-still]:first-child img{position:absolute;inset:0}
+.story.chloe-the-cat button[data-still]:nth-child(2){aspect-ratio:1.2}
+#viewer{border:0;padding:0;background:#06080a;max-width:96vw;max-height:95dvh;color:white}
+#viewer::backdrop{background:#000e}
+#viewer img,#viewer video{display:block;max-width:96vw;max-height:93dvh;margin:auto}
+.dismiss{position:fixed;top:16px;right:20px;background:#171d27;color:white;width:44px;height:44px;font-size:30px;line-height:1;z-index:2;border-radius:50%}
+.feature-media img[src*="mina.webp"],.feature-media img[src*="companion-preview"]{object-fit:contain}
+.scene.s1 img{object-fit:contain;max-width:55%;padding-right:3%;mask-image:none}
+@media(max-width:950px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.story{grid-template-columns:1fr;gap:28px}}
+@media(max-width:700px){.scene.s1 img{max-width:100%;height:60vw;padding:0}.filters{gap:12px}.filters button{font-size:13px}.shelf{grid-template-columns:1fr;gap:32px}.gallerytop{gap:12px}.heading h1{margin-bottom:26px}.story .plates{gap:4px}.plates b{bottom:3px;right:3px;font-size:16px;width:25px;line-height:25px}.show{width:91%}.story:is(.portal,.passport) .plates{display:flex;flex-direction:column}.work small{margin:13px 0 5px}}
+.study img{object-fit:contain}.plates button{min-width:0;min-height:0}.plates button img{display:block}.shelf .work[hidden]{display:none}.scene.s1 img{background:transparent}.study .plates:has(> :nth-child(2):last-child) button{aspect-ratio:1.6}.story .plates button:hover img{transform:none}.story .plates button:hover b{background:#1264e7}
